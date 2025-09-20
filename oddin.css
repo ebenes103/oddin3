@@ -52,6 +52,7 @@
         height: 100vh;
         background-position: center;
         background-repeat: no-repeat;
+        background-size: cover;
     }
 
 
@@ -266,7 +267,7 @@ height:50px;
 
 
 .cardss4 img{
-height:50px;
+    height:50px;
     width: 50px;
     padding-top: 50px;
     margin-left: 30px;
@@ -293,4 +294,215 @@ height:50px;
     background-color: white;
 }
 
+.section4 h2{
+font-size: 30px;
+color: black;
+padding-top: 50px;
+margin-left: 10px;
+}
+.section4 h1{
+    font-size: 40px;
+    color: black;
+    padding-top: 30px;
+    margin-left: 10px;
+}
+.cards1,.cards2,.cards3,.cards4,.cards5,.cards6{
+    height: 100vh;
+    width: 100%;
+    /* border: 1px solid black; */
+    display: grid;
+    box-sizing: border-box;
+}
+.cardsss{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    /* grid-template-rows: 1fr 1fr; */
+    padding-top: 50px;
+    width: 100%;
+    height: 100vh;
+}
+.cards1 h3{
+    font-size: 30px;
+    padding-top: 250px;
+    margin-left: 10px;
+}
+.cards1 h4{
+margin-left: 10px;
+padding-bottom: 250px;
+word-spacing: 10px;
+margin-right: 55px;
+font-size: 17px;
+}
 
+.cards2{
+    background-image: url(section4_images/first_image.webp);
+    height: 100vh;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+.cards3{
+    background-image:url(section4_images/second_image.webp) ;
+    height: 100vh;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+.cards4 h3{
+    font-size: 30px;
+    margin-left: 40px;
+    padding-top: 200px;
+}
+.cards4 h4{
+    margin-left: 40px;
+    padding-bottom: 230px;
+    font-size: 17px;
+    margin-right: 70px;
+    word-spacing: 10px;
+}
+.cards5 h3{
+    font-size: 30px;
+    margin-left: 10px;
+    padding-top: 190px;
+}
+.cards5  h4{
+    margin-left: 10px;
+    padding-bottom: 600px;
+    font-size: 23px;
+    gap: 10px;
+}
+.para2{
+    padding-bottom: 400px;
+    font-size: 16px;
+    margin-left: 10px;
+    margin-right: 10px;
+    word-spacing: 10px;
+     margin-right: 20px;
+}
+.para1{
+    word-spacing: 10px;
+    font-size: 22px;
+    margin-left: 10px;
+    padding-top: 20px;
+    word-spacing: 8px;
+   
+}
+.cards6 {
+    background-image: url(section4_images/third_image.webp);
+    height: 100vh;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+.section5{
+    padding-top: 1400px;
+}
+.section5 h2{
+    text-align: center;
+    font-size: 35px;
+}
+.section5 h1{
+    text-align: center;
+    font-size: 40px;
+    padding-top: 20px;
+    word-spacing: 10px;
+}
+.tiles1,.tiles2,.tiles3,.tiles4{
+    border: 1px solid rgb(187, 184, 184);
+    height: 400px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    border-bottom: 0px;
+    border-top: 0px;
+
+}
+.tiles{
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+.tiles1{
+    border-left: 0px;
+}
+.tiles4{
+    border-right: 0px;
+}
+.tiles1 img{
+    height:50px;
+    width: 50px;
+    padding-top: 50px;
+    margin-left: 30px;
+}
+.tiles1 h3{
+    margin-left: 30px;
+    padding-top: 20px;
+    font-size: 20px;
+}
+.tiles1 p{
+    font-size: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+    padding-top: 30px;
+}
+
+
+.tiles2 img{
+    height:50px;
+    width: 50px;
+    padding-top: 50px;
+    margin-left: 30px;
+}
+.tiles2 h3{
+    margin-left: 30px;
+    padding-top: 20px;
+    font-size: 20px;
+}
+.tiles2 p{
+    font-size: 20px;
+    margin-left: 20px;
+    margin-right: 5px;
+    padding-top: 30px;
+}
+
+
+.tiles3 img{
+    height:50px;
+    width: 50px;
+    padding-top: 50px;
+    margin-left: 30px;
+}
+.tiles3 h3{
+    margin-left: 30px;
+    padding-top: 20px;
+    font-size: 20px;
+}
+.tiles3 p{
+    font-size: 20px;
+    margin-left: 20px;
+    margin-right: 5px;
+    padding-top: 30px;
+}
+
+
+.tiles4 img{
+    height:50px;
+    width: 50px;
+    padding-top: 50px;
+    margin-left: 30px;
+}
+.tiles4 h3{
+    margin-left: 30px;
+    padding-top: 20px;
+    font-size: 20px;
+}
+.tiles4 p{
+    font-size: 20px;
+    margin-left: 20px;
+    margin-right: 5px;
+    padding-top: 30px;
+}
